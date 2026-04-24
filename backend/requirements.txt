@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+sqlalchemy==2.0.35
+aiosqlite==0.20.0
+alembic==1.13.3
+pydantic==2.9.0
+pydantic-settings==2.5.0
+celery[redis]==5.4.0
+python-multipart==0.0.9
+Pillow==10.4.0
